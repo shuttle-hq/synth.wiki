@@ -1,5 +1,7 @@
 ![diagram depicting the generation process](https://raw.githubusercontent.com/wiki/getsynth/synth/export%20diagram.png)
 
+*Diagram accurate as of commit [d9cbb1a299affed4d543eb06704b65679ab34d96](https://github.com/WiredSound/synth/tree/d9cbb1a299affed4d543eb06704b65679ab34d96), Synth version 0.6.4, January 11<sup>th</sup> 2022*
+
 Likely one the first commands a new user of Synth would encounter is `synth generate`. As the name would imply, this command is used to *generate* synthetic data based on the JSON schema files found the namespace specified. The generated data may then be written to STDOUT or it may be pumped directly into a database or file. In order to do this, input data is passed through a few distinct stages:
 
 * The [`structopt` crate](https://crates.io/crates/structopt) is first used to **parse command-line arguments** - this extracts information such as the name of the namespace to generate from (a directory path essentially), how to output the generated data (to a database? or to STDOUT?), the PRNG seed, etc.

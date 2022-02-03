@@ -1,5 +1,7 @@
 ![diagram depicting the importation process](https://raw.githubusercontent.com/wiki/getsynth/synth/import%20diagram.png)
 
+*Diagram accurate as of commit [d9cbb1a299affed4d543eb06704b65679ab34d96](https://github.com/WiredSound/synth/tree/d9cbb1a299affed4d543eb06704b65679ab34d96), Synth version 0.6.4, January 11<sup>th</sup> 2022*
+
 Synth has the ability to take some existing data in some format, and from it produce an approprimate namespace that would generate such data. Users can call upon this functionality using the `synth import` command.
 
 As explained in the [generating](Generating) page, the [`structopt` crate](https://crates.io/crates/structopt) is used to parse command-line arguments. Once it has been established that the command is an 'import' command, an instance of `DataSourceParams` is created and used to match to an instance of a structure implementing `ImportStrategy` based on the `--from` argument specified by the user.

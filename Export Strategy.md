@@ -8,7 +8,7 @@ As described in the user documentation [here](https://www.getsynth.com/docs/gett
 
 ## Text-Based Formats
 
-For each text-based format, there are two strategies - one for outputting to STDOUT (i.e. the console), and one for writing to a file. The former uses Rust's `println!` macro to output to the console while the latter uses the Rust standard library's filesystem API.
+For each text-based format, there are two strategies - one for outputting to STDOUT (i.e. the terminal), and one for writing to a file. The former uses Rust's `println!` macro to output to the console while the latter uses the Rust standard library's filesystem API.
 
 ### JSON
 
